@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# One tiny job: carry a single quantum joke from code to file.
+# The punchline itself sits in LINE below; the rest is just plumbing.
+# Same run, same file, every time — nothing random, nothing fetched.
 """Write one original quantum-computing one-liner to entry.txt.
 
 Stdlib only, no network. Reads MAKEFUN_OUTPUT_DIR (fallback ".")
